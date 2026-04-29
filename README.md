@@ -33,9 +33,10 @@ Dedicated to building digital products that are not just functional, but essenti
 
 ### 📫 How to reach me
 
-- **Portfolio**: [tluan-2510.vercel.app](https://tluan-2510.vercel.app) (Thay link sau khi bạn deploy)
-- **LinkedIn**: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- **Email**: your.email@example.com
+- **Portfolio**: [tluan-2510.vercel.app](https://tluan-dev.vercel.app/) 
+- **Facebook**: [Facebook.com/in/tluan](https://web.facebook.com/share/1CGQqFEZqS/?mibextid=wwXIfr&_rdc=1&_rdr)
+- **Zalo**: [zalo.me](zalo.me/0862339640)
+- **Email**: ntlxx2510@gmail.com
 
 ---
 *“Coding the Future one Scalable Layer at a time.”*
