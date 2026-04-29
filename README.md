@@ -1,16 +1,4 @@
-# Hi there, I'm Nguyễn Thành Luân 👋 🚀
-
-### 👨‍💻 Software Engineer | Scalable Systems Enthusiast
-
-Dedicated to building digital products that are not just functional, but essential. Where technical precision meets proactive innovation.
-
-- 🎓 Student at **UTH** (University of Transport and Communications)
-- 🔭 I’m currently working on **Modern Portfolio & Scalable Web Apps**
-- 🌱 I’m currently learning **Next.js, System Design & AI Integration**
-- 💬 Ask me about **JavaScript, React, or Technical Precision**
-- ⚡ Fun fact: I believe in coding the future, one scalable layer at a time.
-
----
+# Hi there, I'm Nguyễn Thành Luân 👋
 
 ### 🛠️ My Tech Stack
 
